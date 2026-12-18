@@ -1,0 +1,65 @@
+# Winter Arc: 90 Day Challenge
+
+> Winter Arc is a free Android app for running a 90-day self-improvement challenge, the "Winter Arc". You pick your daily habits, complete them every day and lock each day into a 90-day matrix that follows the real calendar. It combines a habit tracker, workout plans, health basics and goals, with XP, streaks and ranks. No account and no ads; your data stays on your phone.
+
+## Key facts
+
+- Platform: Android, coming to Google Play. An iPhone version is coming to the App Store.
+- Made by: SlicyLabs.
+- Price: free.
+- Language: English.
+- Account: not needed. Data is stored on the device; backups are files the user saves wherever they like.
+- Ads: none. Only anonymous crash reports and usage statistics, which can be turned off in the app.
+- Website: https://winterarc.fit/
+- Support: support@winterarc.fit
+
+## How it works
+
+1. Pick your non-negotiables: up to 15 daily habits with icons, colours and reminders.
+2. Show up and tick them off. Every habit earns XP, and a daily quest adds a bonus.
+3. Hold the Lock In button to seal the day into the 90-day matrix.
+
+The challenge runs on the real calendar: one day of the arc per calendar day, so it cannot be rushed or skipped ahead.
+
+Two modes:
+
+- Standard: three streak shields cover the days life gets in the way; milestones refill them.
+- Hardcore: no shields. One day without a lock-in and the arc starts again from Day 1.
+
+## Features
+
+- Habits: daily habits, daily quests, evening reflection, a home-screen widget and a focus timer.
+- Ranks: XP from habits, lock-ins, workouts and goals; 7 ranks with animated crests; badges at 10, 30, 60 and 90 days.
+- Training: ready programs for home, gym, cardio, stretching and bar work, a 90-day ARC 90 plan, or your own training week, with a how-to for every exercise.
+- Health & Recovery: water, sleep and focus tracking, a body weight chart, progress photos and guided breathwork.
+- Goals: goals with deadlines, pace charts, step-by-step roadmaps and weekly recaps.
+
+## Who it is for
+
+People who want to do a Winter Arc or another 90-day challenge and need one place to track habits, training and progress every day, without creating an account.
+
+## Pages
+
+- [Home](https://winterarc.fit/): what the app does, how it works, modes and privacy.
+- [About](https://winterarc.fit/about/): who makes Winter Arc (SlicyLabs), what we believe, how the guides are written, how to reach us.
+- [Privacy Policy and Health Disclaimer](https://winterarc.fit/privacy-policy.html)
+
+## Guides
+
+- [Guides](https://winterarc.fit/blog/): all Winter Arc guides in one place, with a live countdown.
+- [What is the Winter Arc?](https://winterarc.fit/blog/what-is-winter-arc/): meaning, origin (2022, viral on TikTok in autumn 2024), the Great Lock In, does it work, how to start.
+- [When does the Winter Arc start?](https://winterarc.fit/blog/winter-arc-start-date/): October 1 to December 31 (92 days; exactly 90 from October 3), dates for 2026 and 2027, starting late.
+- [Winter Arc rules](https://winterarc.fit/blog/winter-arc-rules/): 10 common rules, versions for students, beginners and hardcore, how to make them stick.
+- [Winter Arc daily checklist](https://winterarc.fit/blog/winter-arc-checklist/): a checklist you can tick on the page, routines for school days, gym days and weekends, a weekly chart.
+- [50 Winter Arc ideas](https://winterarc.fit/blog/winter-arc-ideas/): goals and things to do for body, mind, skills, money, room and people, plus what not to do.
+- [Winter Arc workout plan](https://winterarc.fit/blog/winter-arc-workout-plan/): a 4-day gym plan, a no-equipment home plan, a 3-day beginner plan, 90-day progression, bulk or cut.
+- [Winter Arc contract](https://winterarc.fit/blog/winter-arc-contract/): a free template to fill in, sign and save as a PDF or a lock-screen image.
+- [What does "lock in" mean?](https://winterarc.fit/blog/lock-in-meaning/): the slang meaning, where it comes from, the Great Lock In and 7 steps to lock in.
+- [The 90-day challenge](https://winterarc.fit/blog/90-day-challenge/): why 90 days works, how to set one up, rules, ideas for body, mind and money, what can change.
+- [90-day glow up plan for guys](https://winterarc.fit/blog/90-day-glow-up/): training, sleep, skin, style and posture week by week, plus what to skip.
+- [Winter Arc for students](https://winterarc.fit/blog/winter-arc-for-students/): a school-day routine, study methods that work (practice tests, spaced review), rules and exam season.
+- [Winter Arc vs 75 Hard](https://winterarc.fit/blog/winter-arc-vs-75-hard/): Winter Arc, 75 Hard, Summer Arc and Monk Mode compared: length, rules, missed days, who each suits.
+- [How long does it take to build a habit?](https://winterarc.fit/blog/how-long-to-build-a-habit/): a median of 66 days (range 18 to 254, Lally et al. 2009), where the 21-day myth comes from, how to make a habit stick.
+- [Missed a day?](https://winterarc.fit/blog/missed-a-day/): what to do today, the never-miss-twice rule, a minimum version of each habit, no motivation.
+- [How to stop doomscrolling](https://winterarc.fit/blog/how-to-stop-doomscrolling/): 10 fixes (phone out of the bedroom, grayscale, app timers), at night and in the morning.
+- [Fix your sleep schedule](https://winterarc.fit/blog/fix-sleep-schedule/): how much sleep teens and adults need (CDC), a step-by-step reset, waking up early, caffeine.
